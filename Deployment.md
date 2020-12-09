@@ -1,0 +1,2 @@
+To deploy your project, just make sure that the linter doesn't find any error by running `npm run lint`. You can automatically fix them running `npm run lint:fix`.
+Once it's done, run `npm run build`. A ./dist directory is created; that's your compiled project.
